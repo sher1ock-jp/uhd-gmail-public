@@ -44,6 +44,7 @@ dependencies = [
     "eeglabio>=0.1.3",
     "python-dotenv>=1.2.2",
     "pyprep>=0.6.0",
+    "umap-learn>=0.5.11",
 ]
 
 [[tool.uv.index]]
